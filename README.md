@@ -2,7 +2,7 @@
 
 **Data Analyst** based in Bangkok, Thailand.
 
-Two years building production analytics at Brink's and Jaymart Group — Power BI, Python pipelines, SQL across APAC. Recently started building full-stack products as side projects.
+Two years building production analytics at Brink's and Jaymart Group — Power BI dashboards, Python pipelines, and SQL. Recently building full-stack products as side projects.
 
 ---
 
