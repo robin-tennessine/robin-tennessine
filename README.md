@@ -1,86 +1,34 @@
-# Hi 👋 I'm Robin Phonpakdee
+# Hi, I'm Robin Phonpakdee
 
-## Junior Data Analyst | Customer Analytics Specialist
+**Data Analyst** based in Bangkok, Thailand.
 
----
-
-Junior Data Analyst with **1 year of experience** in retail analytics and business intelligence at **Jaymart Holding** (Jaymart Mobile, Casa Lapin).
-
-**Currently specializing in:**
-- 📊 Customer Segmentation & Lifecycle Analysis
-- 📈 Interactive Dashboards & Reporting (Power BI, Python)
-- 🔄 ETL Pipeline Development
-- 📉 Data-Driven Business Insights
-
-**Education:**
-- 🎓 Bachelor of Arts in Business English
+Two years building production analytics at Brink's and Jaymart Group — Power BI, Python pipelines, SQL across APAC. Recently started building full-stack products as side projects.
 
 ---
 
-### 🌐 Portfolio Website
-**→ [robin-tennessine.github.io/portfolio](https://robin-tennessine.github.io/portfolio/)**
+### Featured Project
 
-Showcasing projects in:
-- Customer Segment Flow Analysis (Sankey Diagrams)
-- RFM & K-means Clustering
-- SQL Analytics (200+ queries)
-- ETL Pipelines
-- Power BI Dashboards
+**Brookie Brew.** — Full-stack portfolio (3 live products)
+- Customer website → [brookie-brew-website.pages.dev](https://brookie-brew-website.pages.dev)
+- Management dashboard → [brookie-brew-frontend.workers.dev](https://brookie-brew-frontend.brookie-brew-frontend.workers.dev) · Demo: `admin@brookie-brew.com` / `demo`
+- REST API → [brookie-brew-production.up.railway.app/docs](https://brookie-brew-production.up.railway.app/docs)
+- [github.com/robin-tennessine/brookie-brew](https://github.com/robin-tennessine/brookie-brew)
 
 ---
 
-### 💼 Technical Skills
+### Skills
 
-<p align="left">
-  <!-- Python -->
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="40" height="40" alt="Python" />
-  </a>
-  <!-- SQL -->
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="40" height="40" alt="PostgreSQL" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="40" height="40" alt="MySQL" />
-  </a>
-  <!-- Flask -->
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="40" height="40" alt="Flask" />
-  </a>
-</p>
-
-**Data Analysis:** Python (pandas, numpy, scikit-learn, plotly, matplotlib, seaborn)
-**Business Intelligence:** Power BI (DAX, Power Query), RapidMiner
-**Databases:** PostgreSQL, MySQL
-**Development:** Flask API, Git, Jupyter Notebooks
+| | |
+|---|---|
+| **Data & BI** | Power BI (DAX, data modelling, access control) · SQL · PostgreSQL · Python (pandas, NumPy) |
+| **ETL & Automation** | Power Query · RapidMiner · Windows Task Scheduler |
+| **Development** | React · Next.js · TypeScript · FastAPI · SQLAlchemy · Git |
+| **Tools** | Cloudflare · Railway · Stripe · Chart.js · CargoWise · SAP BusinessObjects |
 
 ---
 
-### 🚀 Featured Project
+### Contact
 
-**Professional Customer Segment Flow Analysis**
-- Interactive Sankey diagrams showing customer lifecycle transitions
-- Start/End year snapshots with percentage labels
-- 88% Active retention rate | 352 new members tracked
-- Replicates Power BI DAX logic in Python
-
-[View Project →](https://github.com/robin-tennessine/portfolio/tree/main/python_analysis)
-
----
-
-### 📫 Contact
-
-- 🌐 **Website:** [robin-tennessine.github.io/portfolio](https://robin-tennessine.github.io/portfolio/)
-- 💼 **LinkedIn:** [robin-phonpakdee-4a4782251](https://www.linkedin.com/in/robin-phonpakdee-4a4782251)
-- 📧 **Email:** [robint.phonpakdee@gmail.com](mailto:robint.phonpakdee@gmail.com)
-- 🇹🇭 **Based in:** Bangkok, Thailand
-
----
-
-### 📊 GitHub Stats
-
-![Robin's GitHub stats](https://github-readme-stats.vercel.app/api?username=robin-tennessine&show_icons=true&theme=tokyonight)
-
----
-
-*Transforming data into actionable business insights through analytics and visualization*
+- Email: [robint.phonpakdee@gmail.com](mailto:robint.phonpakdee@gmail.com)
+- LinkedIn: [linkedin.com/in/robin-phonpakdee-4a4782251](https://linkedin.com/in/robin-phonpakdee-4a4782251)
+- Based in Bangkok, Thailand
